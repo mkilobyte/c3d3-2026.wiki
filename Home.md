@@ -13,3 +13,19 @@ This is where I will put in all my notes from week 2 of the C3D3 Bootcamp
 4. Negative binomial
  
 
+# Plotting in Base R
+
+### Boxplots
+
+```
+#Multiple vectors
+
+alpha <- rnorm(10)
+beta <- rnorm(100)
+gamma <- rnorm(200, mean = 1, sd = 2)
+boxplot(alpha, beta, gamma)
+
+```
+### Histograms
+### Heatmaps
+### Scatterplots
