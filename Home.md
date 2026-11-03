@@ -56,3 +56,11 @@ boxplot(alpha, beta, gamma)
 - for intermediate groups between 10 -49, try both and compare
 - for small groups <10, use wilcoxon test
 
+# Generalized Linear Models
+
+
+# Survival Analysis
+### 
+### Log Rank Test
+### Cox Proportional Hazards model
+
