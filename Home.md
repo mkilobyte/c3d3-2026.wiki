@@ -26,6 +26,12 @@ gamma <- rnorm(200, mean = 1, sd = 2)
 boxplot(alpha, beta, gamma)
 
 ```
+
 ### Histograms
+
+
 ### Heatmaps
+
+
 ### Scatterplots
+
