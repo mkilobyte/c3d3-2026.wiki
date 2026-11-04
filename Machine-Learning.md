@@ -54,5 +54,16 @@ refit on many training resamples and predict the same fixed test cases:
 * irreducible error: noise in the outcome. Cases with identical features can have different outcomes, so no model can remove it.
 
 
+Penalized Linear Models
+
+|                |  Penalty                |   Effect       |
+|----------------|-------------------------|----------------|
+| Ridge          | sum of squared coefficients| shrinks all coefficients, stabilizes correlated features|
+| Lasso          | sum of absolute coefficients| sets some coefficents to zero, selecting feaures|
+| Elastic Net    | a mix of both           | shrinks and selects|
+
+
+
+
 
 
