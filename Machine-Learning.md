@@ -12,3 +12,12 @@
 **Clustering:** part of exploratory data analysis, first look at structure in the data
 
 **Decomposition:** part of preprocessing, the prep of data for modeling
+
+
+# Supervised learning
+
+### maps from features to outcomes:  y = f(X)
+
+1. features (inputs for each case: demographics, clin data, imaging) --> 
+2. Learned Mapping (algo trained on cases which both are observed) --> 
+3. Outcome (what is predicted for each case, such as a dx)
