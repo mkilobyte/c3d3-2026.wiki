@@ -89,3 +89,33 @@ Gradient boosting: a weighted sum of many shallow trees grown in sequence
 * 
 
 # Day 1 - Implementation
+## Decomposition
+
+```
+dat <- read("path/to/data.csv")
+x <- dat[, !"subtype"]
+dat_pca <- decomp(x, config - setup_PCA(k = 3L))
+pcs <- transformed(dat_pca) # transformed() returns one row per case and one column per component
+
+#draw scatterplot
+draw_scatter(
+  pcs[[1]], pcs[[2]],
+  group = dat[["subtype"]],
+  xlab = "PC1", ylab = "PC2"
+)
+
+get_metrics(pcs)
+
+dat_ica <- decomp
+
+# K-Means clustering
+dat_km <- cluster(x, config = setup_KMeans(k = 3L))
+table(clusters(dat_km), dat[["subtype"]])
+
+draw_scatter(
+  pcs[[1]], pcs[[2]],
+  group = dat[["subtype"]],
+  xlab = "PC1", ylab = "PC2"
+)
+
+```
