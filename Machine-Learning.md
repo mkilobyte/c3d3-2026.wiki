@@ -6,7 +6,7 @@
 
 * **Unsupervised learning** - has no outcome. Clustering groups similar cases ([Chapter 45](https://ssc.ucsf.edu/c3ds/ml-clustering.html)), often as part of exploratory analysis. Decomposition represents the cases with fewer variables ([Chapter 43](https://ssc.ucsf.edu/c3ds/ml-decomposition.html)), often as part of preprocessing.
 
-* **Self-supervised learning** -  takes the target from the input itself, for example by hiding part of it and predicting the hidden part.
+* **Self-supervised learning** -  takes the target from the input itself, for example by hiding part of it and predicting the hidden part. (How LLMs work)
 * **Reinforcement learning** - learns a policy, a rule for choosing actions, from rewards received over time.
 
 **Clustering:** part of exploratory data analysis, first look at structure in the data
@@ -21,3 +21,20 @@
 1. features (inputs for each case: demographics, clin data, imaging) --> 
 2. Learned Mapping (algo trained on cases which both are observed) --> 
 3. Outcome (what is predicted for each case, such as a dx)
+
+
+## Two Reasons to Train a Model
+
+* Predict an Outcome that is not yet observed. This requires good performance on new cases
+* Learn about the World. Requires an interpretable model, and describes associations in the data, not causal effects
+
+## Loss, Parameters, & Hyperparameters
+
+* Loss: measures cost of an error, such as squared error (observed - predicted)^2
+* Parameters: includes coefficients and split points; learned from data
+* Hyperparameters: penalties, or depth of tree; set before fitting
+
+* these all affect the training process, and therefore the model produced, but don't typically appear in the model itself
+* ex: in GLMNET, the penalty /lambda changes the coefficients, but the model is a regular linear model.  (y = 12 + 2.4*age + 1.5*Male)
+
+
