@@ -46,6 +46,13 @@
 * Underfitting: too little flexibility to capture the relationship, so both errors are high
 * Overfitting: the model fits noise in the training cases, so training error is low, and test error is higher
 
+## Bias, variance and irreducible error
+
+refit on many training resamples and predict the same fixed test cases:
+* bias: avg prediction across the resamples, minus the true value; systematic error
+* Variance: spread of those predictions around their average; sensitivity to the training cases
+* irreducible error: noise in the outcome. Cases with identical features can have different outcomes, so no model can remove it.
+
 
 
 
