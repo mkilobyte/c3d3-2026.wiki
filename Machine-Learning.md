@@ -38,3 +38,14 @@
 * ex: in GLMNET, the penalty /lambda changes the coefficients, but the model is a regular linear model.  (y = 12 + 2.4*age + 1.5*Male)
 
 
+## Training error, test error, overfitting
+
+* Training Error: avg loss on the cases used to fit the model
+* Test Error: avg loss on held-out cases, which estimates error on new cases
+* Flexibility/complexity: the range of functions a model can represent
+* Underfitting: too little flexibility to capture the relationship, so both errors are high
+* Overfitting: the model fits noise in the training cases, so training error is low, and test error is higher
+
+
+
+
