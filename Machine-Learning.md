@@ -119,3 +119,6 @@ draw_scatter(
 )
 
 ```
+
+[Hugging Face](https://huggingface.co/)
+[RTEMIS](https://huggingface.co/rtemis)
