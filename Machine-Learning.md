@@ -64,6 +64,21 @@ Penalized Linear Models
 
 
 
+## Decision Trees
+
+* splits cases repeatedly, on one feature at a time, to separate the outcome
+* each final group, a leaf, gives a prediction
+* depth, the number of successive splits, controls flexibility
+* easy to read, and unstable: a small change in the data can change the tree
+
+## Random Forest
+
+The average of many deep trees, grown independently
+* random forests lower variance by averaging
+
+1/B sigma 
+
+Gradient boosting: a weighted sum of many shallow trees grown in sequence
 
 
 
