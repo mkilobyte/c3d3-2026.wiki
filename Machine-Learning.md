@@ -81,4 +81,11 @@ The average of many deep trees, grown independently
 Gradient boosting: a weighted sum of many shallow trees grown in sequence
 
 
+# Clustering
 
+* every algorithm returns clusters, even when the data have none
+* stability: do similar clusters appear in resamples of the data
+* external variables: do clusters differ
+* 
+
+# Day 1 - Implementation
