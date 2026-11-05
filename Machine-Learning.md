@@ -209,3 +209,6 @@ mod <- train(
 
 
 ```
+# Resources
+
+[An Introduction to Statistical Learning](https://www.statlearning.com/)
