@@ -170,3 +170,28 @@ Same accuracy: 2 simulated classifiers, 10k cases each, reach 0.90 accuracy
 1. outer resampling
 2. inner resampling
 3. refit and test
+
+## Application samples
+**Site-specific vs pooled model**
+
+ex: model trained with data from one hospital, might not work as well at another hospital bc different population, etc
+* train individual/local models for each hospital 
+* pool all the data together and train larger model for overall population
+
+
+## Is the model ready?
+* what level of performance is good enough for use?
+* does it perform equally well across subpopulations? often ot, and you need to know
+* data and practice chagne: how often should a model be retrained?
+* how do you decide that a newer model is better than the current one?
+
+maybe have another model that decides which of the other models is better for a subpopulation
+
+# Supervised Workflow Overview
+1. data input - read in data: read()
+2. Data check - summarizes types, issues, recommendations: check_data()
+3. Visualize - create interactive graphics: draw()
+4. train - tune and validate the supervised model: train()
+5. present - describe results and generate visual evidence: present()
+6. explain - explain model predictions: explain()
+7. review and write up - generate methods to explain: review(); writeup()
