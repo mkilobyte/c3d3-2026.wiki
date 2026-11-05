@@ -122,3 +122,30 @@ draw_scatter(
 
 [Hugging Face](https://huggingface.co/)
 [RTEMIS](https://huggingface.co/rtemis)
+
+
+# Supervised Learning
+
+### Precision-Recall Curve VS ROC curve
+* use precision-recall when positives re rare, andeach flagged case has a cost
+* read it against the prevalence, the share of cases with the condition: uninformative scores give a flat line at the prevalence, not 0.5
+* imbalance
+* ROC (Receiver Operating Characteristic): A curve plotting true positive rate vs. false positive rate across all classification thresholds. The name originates from WWII radar signal detection. 
+* AUC (Area Under the Curve): A single number summarizing the ROC curve. It represents the probability that the model ranks a randomly chosen positive example higher than a negative one
+
+## Judging accuracy of model
+1. Look at confusion matrix
+2. Look at balanced vs imbalanced (looking at prevalence)
+
+Same accuracy: 2 simulated classifiers, 10k cases each, reach 0.90 accuracy
+
+## Which Error matters?
+
+|Example | Priority| Why|
+|--------|---------|----|
+| screening with a confirmatory test | Sensitivity | False positive is resolved by the next test|
+| serious condition, safe treatment | sensitivity| a missed case costs more than unneeded treatment|
+| treatment with serious side effects | specificity | a false positive exposes patient to harm|
+| Limited or expensive treatment | Top-k PPV| Capacity fixes how many can be treated: PPV among the k highest-risk cases|
+| Both errors matter, classes unequal | Balanced Accuracy | weights the two classes equally at one threshold |
+| No threshold chosen, comparing models | AUC | Summarizes the rankings across all threshold |
