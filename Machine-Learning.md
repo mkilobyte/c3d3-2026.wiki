@@ -195,3 +195,17 @@ maybe have another model that decides which of the other models is better for a 
 5. present - describe results and generate visual evidence: present()
 6. explain - explain model predictions: explain()
 7. review and write up - generate methods to explain: review(); writeup()
+
+```
+mod <- train(
+  dat_train,
+  dat_test = dat_test,
+  hyperparameters = setup_LightGBM(max_depth = tune_over(2:4), learning_rate = tune_over(0.001, 0.005, 0.01), feature_fraction = tune_over(.5, .9) # each feature multiplies the number of models: 3 * 3 * 2 +1
+# LightGBM implementation features automatic tuning of the number of the trees through early stopping. Don't set a static max-depth, give model flexibility to have shallower or deeper trees as needed per dataset.
+# tune_over() triggers a grid search: 3*5+1 = 16 models using 5-fold CV tuning default
+  outer_resampling_config = setup_KFold()
+  outdir = "path/to/outdir"
+)
+
+
+```
