@@ -149,3 +149,24 @@ Same accuracy: 2 simulated classifiers, 10k cases each, reach 0.90 accuracy
 | Limited or expensive treatment | Top-k PPV| Capacity fixes how many can be treated: PPV among the k highest-risk cases|
 | Both errors matter, classes unequal | Balanced Accuracy | weights the two classes equally at one threshold |
 | No threshold chosen, comparing models | AUC | Summarizes the rankings across all threshold |
+
+
+# Resampling
+1. Holdout: one split, a single variable estimate
+2. k-fold cross-validation: each case is tested exactly once
+3. repeated subsampling: independent splits,  case can be tested often or never
+4. bootstrap: drawn with replacement. Height shows how often a case was drawn
+5. Grouped: related cases stay together, such as visits of one patient
+6. Temporal: train on earlier cases, test on later cases
+
+
+## Resampling Terms
+* Fold: one of k equal parts of the cases; each serves once as the test set
+* stratified: each resample keeps the outcome proportions of the full data
+* with replacement: a case can be drwn more than once, as in the bootstrap
+* development sample: all the cases available to build and assess a model
+
+### Examples
+1. outer resampling
+2. inner resampling
+3. refit and test
