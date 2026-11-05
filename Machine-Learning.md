@@ -124,7 +124,7 @@ draw_scatter(
 [RTEMIS](https://huggingface.co/rtemis)
 
 
-# Supervised Learning
+# [Supervised Learning](https://amlr.rtemis.org/)
 
 ### Precision-Recall Curve VS ROC curve
 * use precision-recall when positives re rare, andeach flagged case has a cost
