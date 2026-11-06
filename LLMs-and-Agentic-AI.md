@@ -33,9 +33,13 @@ A workflow fixes the path in code. An agent chooses its path at run time
 A model is given unstructured text: "67-year-old woman with type 2 diabetes. HbA1c 8.2%. Started on metformin.
 
 ### Give model a schema:
+
 age: integer
+
 sex: "F" | "M"
+
 hba1c_pct: number
+
 drug: string
 
 ### Constrained Decoding
