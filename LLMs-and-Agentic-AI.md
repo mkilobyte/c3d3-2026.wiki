@@ -3,3 +3,28 @@ LLMs alone produce text; tools let it act on the world
 * the model emits a structured request: a tool name and its arguments
    * examples of tools: web search, calculator
 * part of why we don't trust llms is they are confidently wrong
+* SOFTWARE outside the model runs the tool and returns the result to the context
+
+### Agents
+* Are LLMs that use tools in a loop guided by results
+
+1. Human sets the goal, grants permissions, approves actions
+2. LLM: decides the next step using **Context** (system instructions, goal, tool call, tool result, tool call, tool result)
+3. Tools: software outside the model runs each call (search - literature and web, files - read and write, code - run scripts and tests, data - query database, services - external systems
+
+
+## Workflows and Agents
+1. Prompt chaining: each step takes the previous output
+2. Routing: classify, then send to a specialist
+3. Parallelization: split in code, then combine
+4. Orchestrator-workers:  central LLM assigns subtasks
+5. Evaluator-optimizer: one LLM critiques another
+6. Agent: the LLM chooses each step
+
+A workflow fixes the path in code. An agent chooses its path at run time
+
+## Reasoning
+"Think through this task step-by-step"
+* ***Chain of Thought***: intermediate tokens improve the accuracy on multi-step problems
+* Reasoning models learn this behavior from reinforcement learning at a cost in time and tokens (Guo et al., 2025)
+* A trace is generated text: it can omit what determined the answer
