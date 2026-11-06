@@ -28,3 +28,29 @@ A workflow fixes the path in code. An agent chooses its path at run time
 * ***Chain of Thought***: intermediate tokens improve the accuracy on multi-step problems
 * Reasoning models learn this behavior from reinforcement learning at a cost in time and tokens (Guo et al., 2025)
 * A trace is generated text: it can omit what determined the answer
+
+##Structured Outputs
+A model is given unstructured text: "67-year-old woman with type 2 diabetes. HbA1c 8.2%. Started on metformin.
+
+### Give model a schema:
+age: integer
+sex: "F" | "M"
+hba1c_pct: number
+drug: string
+
+### Constrained Decoding
+each step keeps only the tokens the schema allows
+
+### Validated Output
+outputs structured data pulled from unstructured text
+```
+{"age": 67,
+ "sex": "F",
+ "hba1c_pct": 8.2,
+ "drug": "metformin"
+}
+```
+
+
+
+# AI Coding Agents
