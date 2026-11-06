@@ -66,4 +66,20 @@ outputs structured data pulled from unstructured text
 1. Humans: rely on for scientific questions, domain and causal reasoning, ethical judgement, accountability (limits: limited time and attendtion, automation bias)
 2. LLMs: rely on for reading and summarizing; writing code and drafts; 
 
+
+### Responsible Use
+* confidentiality: send patient data only to systems approved for those data
+* authorship: AI tools are not authors; humans are responsible for accuracy, integrity, and orginality
+* disclosure: report which tools were used and how
+* reproducibility: keep code, data versions, model versions, and prompts
+* agent permissions: grant the least access a task requires; files and web pages can carry instructions that an agent may follow
+
+### before you trust the output:
+* can you state the qusestion and the method without the assistant?
+* have you read the code, and does it pass tests with known answers?
+* have you chekced each refernce aginst its source?
+* does every number trace to code that you can run?
+* could a colleague reproduce the result from the code
+
+with stathis.gennatas@ucsf.edu rtemis.org
      
