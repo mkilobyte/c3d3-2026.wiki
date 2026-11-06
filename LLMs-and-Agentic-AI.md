@@ -58,3 +58,12 @@ outputs structured data pulled from unstructured text
 
 
 # AI Coding Agents
+
+* Anthropic: Claude
+* Open AI: Codex
+
+## Use Each component for its strength
+1. Humans: rely on for scientific questions, domain and causal reasoning, ethical judgement, accountability (limits: limited time and attendtion, automation bias)
+2. LLMs: rely on for reading and summarizing; writing code and drafts; 
+
+     
